@@ -1,0 +1,100 @@
+{
+    "manifest": {
+        "displayName": "版本（Git）",
+        "description": "在作品目录里用 git 记录改动：看提交图与分支、提交、推送到远端或从远端拉取。"
+    },
+    "settingsSections": {
+        "main": {
+            "title": "版本（Git）",
+            "groups": {
+                "commit": {
+                    "title": "提交"
+                },
+                "remote": {
+                    "title": "远端"
+                }
+            }
+        }
+    },
+    "settings": {
+        "authorName": {
+            "title": "作者名",
+            "description": "提交时用的作者名。留空时用 git 自己的 user.name。"
+        },
+        "authorEmail": {
+            "title": "作者邮箱",
+            "description": "提交时用的作者邮箱。留空时用 git 自己的 user.email。"
+        },
+        "pullMode": {
+            "title": "拉取方式",
+            "description": "“只快进”遇到分叉会直接报错，不会替你合并出冲突。"
+        },
+        "historyLimit": {
+            "title": "历史条数上限",
+            "description": "提交图最多取多少个提交，0 表示不限。大仓库一次全取会很慢。"
+        }
+    },
+    "views": {
+        "git": {
+            "title": "版本"
+        }
+    },
+    "git": {
+        "loading": "正在读取仓库…",
+        "detached": "游离 HEAD",
+        "clean": "没有未提交的改动",
+        "stagedChanges": "暂存的更改",
+        "stage": "加入暂存区",
+        "unstage": "取消暂存",
+        "changes": "更改",
+        "message": "提交信息",
+        "messagePlaceholder": "消息（Ctrl+Enter 在“{{branch}}”提交）",
+        "commit": "提交全部改动",
+        "commitAndPush": "提交并推送",
+        "commitOnly": "只提交",
+        "moreActions": "更多操作",
+        "refresh": "刷新",
+        "tabHistory": "历史",
+        "tabRemote": "远端与分支",
+        "historyLoading": "正在读取提交历史…",
+        "historyEmpty": "还没有提交",
+        "historyTruncated": "只显示了最近的若干个提交，可以在设置里调大上限。",
+        "allBranches": "全部分支",
+        "fileHistory": "文件历史",
+        "fileHistoryEmpty": "这个文件还没有提交过",
+        "close": "关闭",
+        "diffNoFile": "没有选中文件",
+        "diffPick": "在左侧「版本」里点一个文件，再点一次提交，这里显示那次改动",
+        "diffSplit": "左右",
+        "diffInline": "行内",
+        "diffInPanel": "差异已开在底部面板（若没看到，点面板标题栏里的「差异」）",
+        "diffLoading": "正在读取这次改动…",
+        "diffBinary": "二进制文件，不显示差异",
+        "branches": "分支",
+        "newBranch": "新建分支",
+        "newBranchPlaceholder": "新分支名",
+        "createBranch": "新建并切换",
+        "renameBranch": "改名",
+        "renameBranchPlaceholder": "新的分支名",
+        "remote": "远端",
+        "noRemote": "还没有远端仓库",
+        "addRemote": "填一个远端地址",
+        "changeRemote": "改远端地址",
+        "remotePlaceholder": "https://github.com/lemonsleet/某部作品.git",
+        "saveRemote": "保存",
+        "cancel": "取消",
+        "sync": "与远端同步",
+        "push": "推送",
+        "pull": "拉取",
+        "fetch": "只取回",
+        "notRepository": "这个作品还不是 git 仓库",
+        "notRepositoryHint": "初始化之后，改动会在作品目录里按 git 的方式记录。",
+        "init": "初始化仓库",
+        "masterNotice": "当前分支是 master（老仓库的缺省名）。新仓库会直接从 main 开始。",
+        "renameToMain": "改成 main",
+        "ahead_one": "本地领先远端 {{count}} 个提交",
+        "ahead_other": "本地领先远端 {{count}} 个提交",
+        "behind_one": "远端领先本地 {{count}} 个提交",
+        "behind_other": "远端领先本地 {{count}} 个提交"
+    }
+}

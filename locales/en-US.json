@@ -1,0 +1,100 @@
+{
+    "manifest": {
+        "displayName": "Version (Git)",
+        "description": "Record changes in the book folder with git: see the commit graph and branches, commit, push to or pull from a remote."
+    },
+    "settingsSections": {
+        "main": {
+            "title": "Version (Git)",
+            "groups": {
+                "commit": {
+                    "title": "Commit"
+                },
+                "remote": {
+                    "title": "Remote"
+                }
+            }
+        }
+    },
+    "settings": {
+        "authorName": {
+            "title": "Author name",
+            "description": "Author name used for commits. Empty uses git's own user.name."
+        },
+        "authorEmail": {
+            "title": "Author email",
+            "description": "Author email used for commits. Empty uses git's own user.email."
+        },
+        "pullMode": {
+            "title": "Pull mode",
+            "description": "Fast-forward only refuses to merge when the branches diverged."
+        },
+        "historyLimit": {
+            "title": "History limit",
+            "description": "How many commits the graph loads at most. 0 means no limit; big repositories are slow."
+        }
+    },
+    "views": {
+        "git": {
+            "title": "Version"
+        }
+    },
+    "git": {
+        "loading": "Reading the repository…",
+        "detached": "detached HEAD",
+        "clean": "No uncommitted changes",
+        "stagedChanges": "Staged Changes",
+        "stage": "Stage",
+        "unstage": "Unstage",
+        "changes": "Changes",
+        "message": "Commit message",
+        "messagePlaceholder": "Message (Ctrl+Enter to commit on “{{branch}}”)",
+        "commit": "Commit all changes",
+        "commitAndPush": "Commit & Push",
+        "commitOnly": "Commit",
+        "moreActions": "More actions",
+        "refresh": "Refresh",
+        "tabHistory": "History",
+        "tabRemote": "Remote & branches",
+        "historyLoading": "Reading the commit history…",
+        "historyEmpty": "No commits yet",
+        "historyTruncated": "Only the most recent commits are shown; raise the limit in settings.",
+        "allBranches": "All branches",
+        "fileHistory": "File history",
+        "fileHistoryEmpty": "This file has no commits yet",
+        "close": "Close",
+        "diffNoFile": "No file selected",
+        "diffPick": "Pick a file and a commit in the Version view on the left; the change shows here",
+        "diffSplit": "Side by side",
+        "diffInline": "Inline",
+        "diffInPanel": "The diff opened in the bottom panel (use the Diff tab if you don't see it)",
+        "diffLoading": "Reading this change…",
+        "diffBinary": "Binary file, no diff shown",
+        "branches": "Branches",
+        "newBranch": "New branch",
+        "newBranchPlaceholder": "New branch name",
+        "createBranch": "Create and switch",
+        "renameBranch": "Rename",
+        "renameBranchPlaceholder": "New branch name",
+        "remote": "Remote",
+        "noRemote": "No remote yet",
+        "addRemote": "Set a remote URL",
+        "changeRemote": "Change remote URL",
+        "remotePlaceholder": "https://github.com/lemonsleet/your-book.git",
+        "saveRemote": "Save",
+        "cancel": "Cancel",
+        "sync": "Sync with remote",
+        "push": "Push",
+        "pull": "Pull",
+        "fetch": "Fetch",
+        "notRepository": "This book is not a git repository yet",
+        "notRepositoryHint": "After initialising, changes are recorded by git inside the book folder.",
+        "init": "Initialise repository",
+        "masterNotice": "This branch is master (the old default). New repositories start on main.",
+        "renameToMain": "Rename to main",
+        "ahead_one": "{{count}} commit ahead of the remote",
+        "ahead_other": "{{count}} commits ahead of the remote",
+        "behind_one": "{{count}} commit behind the remote",
+        "behind_other": "{{count}} commits behind the remote"
+    }
+}
